@@ -74,18 +74,26 @@ The findings challenge the notion of a unified "criminal brotherhood," as no sig
 Although constrained by sample size and the specificity of the setting, this research aims to provide novel insights into the psychosocial effects of incarceration. By illuminating the complex interplay between exclusion, identity, and cooperation, the thesis contributes to the broader goal of enhancing rehabilitation efforts.
 </small><br><br/></div>
 
-
+<!--
 **Beyond Exclusion: Understanding the Complexities of Social Identity and Provision of Public Goods in Experimental Settings**. <br/>
 <small>[ <a href="#/" onclick="visib('beyond-exclusion')">Abstract</a> ] </small>
 
 <div id="beyond-exclusion" style="display: none; text-align: justify; line-height: 1.2" ><small>
 This research explores the impact of social exclusion and social identity on cooperation through a three-stage experimental design. In the early stages, participants established their group identity on the basis of their preferences for abstract paintings. The first experimental stage involved symmetrical and asymmetrical one-shot prisoner's dilemma (PD) games, revealing that cooperation rates were higher in the asymmetrical PD, despite the unchanged Nash equilibrium favoring defection. The concept of the "veil of ignorance" could explain this increased cooperation, by promoting empathy between participants. The second experimental stage, a public goods game, showed that prior social exclusion led to lower contributions, but that strong group identification and internal locus of control mitigated this effect, leading to some increased contributions from the socially excluded individuals. These results highlight the complexity of social exclusion and the important roles of social identity and individual characteristics in cooperative behavior. They pave the way for future field experiments, which should investigate the interaction between these factors to inform policies promoting social cohesion and prosocial behavior.
 </small><br><br/></div>
+-->
 
 
 - - -
 
 ## Not-So-Econ
+
+**Salariés de l'illégalité : Reprise matérialiste de la question lumpen depuis le sous-prolétariat racisé**. <br/>
+<small>[ <a href="#/" onclick="visib('lumpen')">Abstract</a> ] </small>
+
+<div id="lumpen" style="display: none; text-align: justify; line-height: 1.2" ><small>
+<!-- xxxxxxxxxxxxx -->
+</small><br><br/></div>
 
 **Philosophical Foundations: Racial Realism, Black Male Studies, and the Dehumanization of Black Men**. <br/>
 <small>[ <a href="#/" onclick="visib('phil-foundations')">Abstract</a> ] </small>
