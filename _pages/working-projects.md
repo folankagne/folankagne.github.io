@@ -18,6 +18,7 @@ Although constrained by sample size and the specificity of the setting, this res
 
 </details>
 
+<!--
 ### Beyond Exclusion: Understanding the Complexities of Social Identity and Provision of Public Goods in Experimental Settings
 
 <details>
@@ -26,8 +27,16 @@ Although constrained by sample size and the specificity of the setting, this res
 This research explores the impact of social exclusion and social identity on cooperation through a three-stage experimental design. In the early stages, participants established their group identity on the basis of their preferences for abstract paintings. The first experimental stage involved symmetrical and asymmetrical one- shot prisoner’s dilemma (PD) games, revealing that cooperation rates were higher in the asymmetrical PD, despite the unchanged Nash equilibrium favoring defection. The concept of the “veil of ignorance” could explain this increased cooperation, by promoting empathy between participants. The second experimental stage, a public goods game, showed that prior social exclusion led to lower contributions, but that strong group identification and internal locus of control mitigated this effect, leading to some increased contributions from the socially excluded individuals. These results highlight the complexity of social exclusion and the important roles of social identity and individual characteristics in cooperative behavior. They pave the way for future field experiments, which should investigate the interaction between these factors to inform policies promoting social cohesion and prosocial behavior.<br><br>
 
 </details>
+-->
 
 ## Not-So-Econ Work
+
+### Salariés de l'illégalité : Reprise matérialiste de la question lumpen depuis le sous-prolétariat racisé
+
+<details>
+<summary>Abstract</summary>
+
+</details>
 
 ### Philosophical Foundations: Racial Realism, Black Male Studies, and the Dehumanization of Black Men
 
