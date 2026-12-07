@@ -1,0 +1,64 @@
+@use "../../styles/variables.scss" as *;
+
+.marginalia-archive {
+  margin-top: 2em;
+}
+
+.marginalia-year {
+  & + & {
+    margin-top: 2.5em;
+  }
+}
+
+.marginalia-year-title {
+  font-family: var(--headerFont);
+  font-weight: $normalWeight;
+  border-bottom: 1px solid var(--lightgray);
+  padding-bottom: 0.3em;
+  margin-bottom: 1em;
+}
+
+ul.marginalia-entries {
+  list-style: none;
+  margin: 0;
+  padding-left: 0;
+}
+
+li.marginalia-entry {
+  display: grid;
+  grid-template-columns: fit-content(7em) 1fr;
+  gap: 0 1.5em;
+  padding: 1em 0;
+  border-bottom: 1px solid var(--lightgray);
+
+  &:last-child {
+    border-bottom: none;
+  }
+
+  @media all and ($mobile) {
+    grid-template-columns: 1fr;
+    gap: 0.3em 0;
+  }
+}
+
+.marginalia-entry-meta {
+  color: var(--gray);
+  font-size: 0.85em;
+  padding-top: 0.2em;
+  white-space: nowrap;
+}
+
+.marginalia-entry-title {
+  margin: 0 0 0.3em 0;
+
+  & > a {
+    background-color: transparent;
+  }
+}
+
+.marginalia-entry-excerpt {
+  color: var(--darkgray);
+  margin: 0;
+  opacity: 0.85;
+  line-height: 1.5;
+}
