@@ -230,6 +230,11 @@ export function transformLink(src: FullSlug, target: string, opts: TransformOpti
   let targetSlug = transformInternalLink(target)
 
   if (opts.strategy === "relative") {
+    // Ajout local : un lien qui commence par « / » part de la racine du site
+    // (liens hérités de l'ancien site Jekyll, par exemple /files/....pdf).
+    if (target.startsWith("/")) {
+      return joinSegments(pathToRoot(src), stripSlashes(targetSlug.slice(".".length))) as RelativeURL
+    }
     return targetSlug as RelativeURL
   } else {
     const folderTail = isFolderPath(targetSlug) ? "/" : ""
